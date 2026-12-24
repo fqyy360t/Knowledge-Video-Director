@@ -1,0 +1,82 @@
+<svg viewBox="0 0 1360 250" width="1360" height="250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+      .t { font-size: 23px; font-weight: 700; fill: #0F172A; }
+      .sub { font-size: 14px; fill: #64748B; }
+      .st { font-size: 15.5px; font-weight: 700; fill: #0F172A; }
+      .sd { font-size: 12.5px; fill: #475569; }
+      .n { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1360" height="250" fill="#F6F8FB"/>
+  <text x="60" y="46" class="t">一条知识视频的叙事脊柱</text>
+  <text x="340" y="46" class="sub">SKILL.md §2 · 每个镜头都为下一段的问题服务</text>
+
+  <g>
+    <rect x="60" y="76" width="190" height="132" rx="12" fill="#FFFFFF" stroke="#D8DEE8"/>
+    <circle cx="84" cy="102" r="13" fill="#2563EB"/>
+    <text x="84" y="107" text-anchor="middle" class="n">1</text>
+    <text x="106" y="107" class="st">熟悉的对象</text>
+    <text x="76" y="138" class="sd">先展示观众认识的东西</text>
+    <text x="76" y="160" class="sd">建立参照与疑问</text>
+    <text x="76" y="182" class="sd">画面必须与主题强相关</text>
+  </g>
+  <g>
+    <rect x="270" y="76" width="190" height="132" rx="12" fill="#FFFFFF" stroke="#D8DEE8"/>
+    <circle cx="294" cy="102" r="13" fill="#2563EB"/>
+    <text x="294" y="107" text-anchor="middle" class="n">2</text>
+    <text x="316" y="107" class="st">隐藏的机制</text>
+    <text x="286" y="138" class="sd">揭示意想不到的前提</text>
+    <text x="286" y="160" class="sd">剖切 / 爆炸 / 放慢</text>
+    <text x="286" y="182" class="sd">把看不见的东西变成可见</text>
+  </g>
+  <g>
+    <rect x="480" y="76" width="190" height="132" rx="12" fill="#FFFFFF" stroke="#D8DEE8"/>
+    <circle cx="504" cy="102" r="13" fill="#0D9488"/>
+    <text x="504" y="107" text-anchor="middle" class="n">3</text>
+    <text x="526" y="107" class="st">最小必要原理</text>
+    <text x="496" y="138" class="sd">只讲到能解释现象为止</text>
+    <text x="496" y="160" class="sd">术语先用日常语言定义</text>
+    <text x="496" y="182" class="sd">公式只在需要时出场</text>
+  </g>
+  <g>
+    <rect x="690" y="76" width="190" height="132" rx="12" fill="#FFFFFF" stroke="#D8DEE8"/>
+    <circle cx="714" cy="102" r="13" fill="#0D9488"/>
+    <text x="714" y="107" text-anchor="middle" class="n">4</text>
+    <text x="736" y="107" class="st">原理产生结果</text>
+    <text x="706" y="138" class="sd">把机制推到可见后果</text>
+    <text x="706" y="160" class="sd">同一原理在不同场景复现</text>
+    <text x="706" y="182" class="sd">观众能自己预测下一步</text>
+  </g>
+  <g>
+    <rect x="900" y="76" width="190" height="132" rx="12" fill="#FFFFFF" stroke="#D8DEE8"/>
+    <circle cx="924" cy="102" r="13" fill="#B45309"/>
+    <text x="924" y="107" text-anchor="middle" class="n">5</text>
+    <text x="946" y="107" class="st">检验与约束</text>
+    <text x="916" y="138" class="sd">用对比 / 现实条件检验</text>
+    <text x="916" y="160" class="sd">哪里的类比不成立</text>
+    <text x="916" y="182" class="sd">注明示意与模型假设</text>
+  </g>
+  <g>
+    <rect x="1110" y="76" width="190" height="132" rx="12" fill="#FFFFFF" stroke="#D8DEE8"/>
+    <circle cx="1134" cy="102" r="13" fill="#B45309"/>
+    <text x="1134" y="107" text-anchor="middle" class="n">6</text>
+    <text x="1156" y="107" class="st">回答与余问</text>
+    <text x="1126" y="138" class="sd">正面回答开场问题</text>
+    <text x="1126" y="160" class="sd">画面回声呼应开头</text>
+    <text x="1126" y="182" class="sd">留一个主题相关的开放问题</text>
+  </g>
+
+  <line x1="252" y1="142" x2="266" y2="142" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="462" y1="142" x2="476" y2="142" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="672" y1="142" x2="686" y2="142" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="882" y1="142" x2="896" y2="142" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="1092" y1="142" x2="1106" y2="142" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <text x="60" y="236" class="sub">钩子必须与主题相关且诚实：不承诺片子无法支撑的结果；结尾不用「你怎么看 / 点赞关注」式通用话术。</text>
+</svg>

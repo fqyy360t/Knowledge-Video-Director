@@ -1,0 +1,116 @@
+<svg viewBox="0 0 1360 640" width="1360" height="640" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+      .title { font-size: 40px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 18px; fill: #475569; }
+      .layer-title { font-size: 20px; font-weight: 700; }
+      .item { font-size: 15px; fill: #1E293B; }
+      .stage-title { font-size: 17px; font-weight: 700; fill: #0F172A; }
+      .stage-desc { font-size: 13.5px; fill: #475569; }
+      .support-title { font-size: 17px; font-weight: 700; fill: #0F172A; }
+      .support-desc { font-size: 13.5px; fill: #475569; }
+      .boundary { font-size: 14.5px; fill: #E2E8F0; }
+      .num { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1360" height="640" fill="#F6F8FB"/>
+
+  <!-- Header -->
+  <text x="60" y="64" class="title">Knowledge Video Director</text>
+  <rect x="1052" y="34" width="248" height="36" rx="18" fill="#E8F0FE" stroke="#C7D8FB"/>
+  <text x="1176" y="57" text-anchor="middle" font-size="14.5" font-weight="600" fill="#2563EB">Agent Skill · Codex 兼容</text>
+  <text x="60" y="100" class="subtitle">把知识主题写成可执行、可验收的电影级知识视频导演 Brief</text>
+
+  <!-- Input card -->
+  <rect x="60" y="130" width="240" height="310" rx="16" fill="#FFFFFF" stroke="#D8DEE8"/>
+  <text x="84" y="168" class="layer-title" fill="#2563EB">输入</text>
+  <g>
+    <rect x="78" y="188" width="204" height="44" rx="10" fill="#F1F5F9" stroke="#E2E8F0"/>
+    <text x="94" y="215" class="item">主题 / 核心问题</text>
+    <rect x="78" y="240" width="204" height="44" rx="10" fill="#F1F5F9" stroke="#E2E8F0"/>
+    <text x="94" y="267" class="item">参考资料与素材</text>
+    <rect x="78" y="292" width="204" height="44" rx="10" fill="#F1F5F9" stroke="#E2E8F0"/>
+    <text x="94" y="319" class="item">目标观众 · 时长画幅</text>
+    <rect x="78" y="344" width="204" height="44" rx="10" fill="#F1F5F9" stroke="#E2E8F0"/>
+    <text x="94" y="371" class="item">事实与授权边界</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <line x1="302" y1="285" x2="344" y2="285" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Core card -->
+  <rect x="350" y="130" width="660" height="310" rx="16" fill="#FFFFFF" stroke="#D8DEE8"/>
+  <text x="376" y="168" class="layer-title" fill="#2563EB">导演框架 · SKILL.md</text>
+
+  <g>
+    <rect x="376" y="186" width="294" height="104" rx="12" fill="#F4F7FF" stroke="#DCE5F5"/>
+    <circle cx="400" cy="212" r="14" fill="#2563EB"/>
+    <text x="400" y="217" text-anchor="middle" class="num">01</text>
+    <text x="424" y="217" class="stage-title">判定知识故事类型</text>
+    <text x="396" y="248" class="stage-desc">8 类知识形态 → 选定主导格式</text>
+    <text x="396" y="270" class="stage-desc">机制 / 建筑 / 科学 / 历史 / 系统…</text>
+  </g>
+  <g>
+    <rect x="690" y="186" width="294" height="104" rx="12" fill="#F4F7FF" stroke="#DCE5F5"/>
+    <circle cx="714" cy="212" r="14" fill="#2563EB"/>
+    <text x="714" y="217" text-anchor="middle" class="num">02</text>
+    <text x="738" y="217" class="stage-title">组织叙事脊柱</text>
+    <text x="710" y="248" class="stage-desc">3 秒钩子 → 因果链 → 结尾余问</text>
+    <text x="710" y="270" class="stage-desc">每段回答上一段提出的问题</text>
+  </g>
+  <g>
+    <rect x="376" y="304" width="294" height="104" rx="12" fill="#F4F7FF" stroke="#DCE5F5"/>
+    <circle cx="400" cy="330" r="14" fill="#2563EB"/>
+    <text x="400" y="335" text-anchor="middle" class="num">03</text>
+    <text x="424" y="335" class="stage-title">设计视觉与声音</text>
+    <text x="396" y="366" class="stage-desc">镜头语言 · 剖切 / 爆炸图 / 分层</text>
+    <text x="396" y="388" class="stage-desc">不可见机制可视化 · 声音叙事</text>
+  </g>
+  <g>
+    <rect x="690" y="304" width="294" height="104" rx="12" fill="#F4F7FF" stroke="#DCE5F5"/>
+    <circle cx="714" cy="330" r="14" fill="#2563EB"/>
+    <text x="714" y="335" text-anchor="middle" class="num">04</text>
+    <text x="738" y="335" class="stage-title">事实边界与质量门</text>
+    <text x="710" y="366" class="stage-desc">事实 / 假设 / 示意图三分标注</text>
+    <text x="710" y="388" class="stage-desc">交付前四类检查 · 返修保留版本</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <line x1="1012" y1="285" x2="1054" y2="285" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Output card -->
+  <rect x="1060" y="130" width="240" height="310" rx="16" fill="#FFFFFF" stroke="#D8DEE8"/>
+  <text x="1084" y="168" class="layer-title" fill="#0D9488">输出</text>
+  <g>
+    <rect x="1078" y="188" width="204" height="44" rx="10" fill="#E6F5F2" stroke="#CDE8E3"/>
+    <text x="1094" y="215" class="item">Production Brief</text>
+    <rect x="1078" y="240" width="204" height="44" rx="10" fill="#E6F5F2" stroke="#CDE8E3"/>
+    <text x="1094" y="267" class="item">资产清单 Manifest</text>
+    <rect x="1078" y="292" width="204" height="44" rx="10" fill="#E6F5F2" stroke="#CDE8E3"/>
+    <text x="1094" y="319" class="item">交付前质量门</text>
+    <rect x="1078" y="344" width="204" height="44" rx="10" fill="#E6F5F2" stroke="#CDE8E3"/>
+    <text x="1094" y="371" class="item">返修单 Revision</text>
+  </g>
+
+  <!-- Support row -->
+  <rect x="60" y="464" width="400" height="92" rx="14" fill="#FFFFFF" stroke="#D8DEE8"/>
+  <text x="84" y="496" class="support-title">references/ · 参考库</text>
+  <text x="84" y="526" class="support-desc">14 类案例模式 · 高端产品片视觉语法</text>
+
+  <rect x="480" y="464" width="380" height="92" rx="14" fill="#FFFFFF" stroke="#D8DEE8"/>
+  <text x="504" y="496" class="support-title">templates/ · 三件套</text>
+  <text x="504" y="526" class="support-desc">Brief · Asset Manifest · Revision Note</text>
+
+  <rect x="880" y="464" width="420" height="92" rx="14" fill="#FFFFFF" stroke="#D8DEE8"/>
+  <text x="904" y="496" class="support-title">examples/ · 四个示例 Brief</text>
+  <text x="904" y="526" class="support-desc">EV 拆解 · Minecraft · 历史绘画 · 高自主产品片</text>
+
+  <!-- Boundary strip -->
+  <rect x="60" y="576" width="1240" height="44" rx="12" fill="#0F172A"/>
+  <text x="84" y="604" class="boundary">边界：不生成视频 · 不联网检索事实 · 缺失素材只能标「示意」 · 高自主授权 ≠ 可编造产品能力</text>
+</svg>
