@@ -116,4 +116,4 @@ Knowledge-Video-Director/
 
 ---
 
-**继续扩展**：新的创作模式写进 [references/case-patterns.md](references/case-patterns.md)（保留“模式而非事实档案”的声明），新模板放 `templates/`，新示例放 `examples/`。本仓库为私有仓库，未附 License。
+**继续扩展**：新的创作模式写进 [references/case-patterns.md](references/case-patterns.md)（保留“模式而非事实档案”的声明），新模板放 `templates/`，新示例放 `examples/`。本仓库已公开，未附 License，转载或商用前请先确认授权。
