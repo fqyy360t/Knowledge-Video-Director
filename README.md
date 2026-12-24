@@ -5,7 +5,7 @@
 
 **建议先看这张图**：输入 → 导演框架 → 输出，一层看完它管什么、不管什么。
 
-[技能正文](SKILL.md) · [怎么装](#怎么装) · [案例模式](references/case-patterns.md) · [Brief 模板](templates/production-brief.md) · [示例](examples/) · [能力边界](#边界)
+[技能正文](SKILL.md) · [怎么装](#怎么装) · [案例模式](references/case-patterns.md) · [Brief 模板](templates/production-brief.md) · [示例](examples/) · [能力边界](#边界) · [看样片](#样片)
 
 ---
 ## 从哪里开始阅读
@@ -17,6 +17,10 @@
 | 改流程 / 加自己的案例 | [仓库结构](#仓库结构) → [references/](references/case-patterns.md) → [templates/](templates/production-brief.md) |
 
 ---
+## 样片
+[![点击播放在线样片《Paper Bridge》：一本厚书压在一张折成瓦楞的纸上](demo/paperbridge-poster.jpg)](https://github.com/fqyy360t/Knowledge-Video-Director/raw/main/demo/paperbridge-film.mp4)
+
+**《Paper Bridge》· 一张折过的纸，如何托起一本厚书**（109 秒 / 1080p / 中文字幕）—— 从厚书下的折纸出发，剖开瓦楞结构、取截面微元、找到中性轴，再回到那张纸。点击封面播放，或[下载 MP4](demo/paperbridge-film.mp4)。
 
 ## 这是什么问题
 让视频 Agent 做“知识讲解”，最常见的翻车不是画质，而是没有导演：一屏屏 PPT 式罗列、镜头与讲解各说各话、把推测讲成事实。这个技能不产出视频，它在开工前把创作收敛成一份可执行的 Brief。
@@ -33,8 +37,7 @@
 
 - **八类知识故事格式**：机制/工程、建筑/基础设施、科学/数学、历史/文化重建、游戏/数字系统、工艺/制造、自然现象、软硬一体产品片。
 - **叙事原则**：3 秒钩子必须具体、可视化且诚实；用一条因果链而非事实清单；结尾先收束再留一个主题相关的余问。
-- **视觉语法**：爆炸图保持装配轴线与相对位置、剖切只去掉必要的表面、分层揭示按外部→结构→子系统排序、流线仅用于能量/力/流体等真实过程。
-- **声音设计**：机械声、按键声、提示音必须对应真实动作；结尾要有收束而非硬切。
+- **视觉与声音语法**：爆炸图保持装配轴线与相对位置、剖切只去掉必要表面、分层揭示按外部→结构→子系统排序、流线仅用于真实过程；机械声、按键声、提示音须对应真实动作。
 - **交付前质量门**：知识、视觉、导演、交付四类检查，不过线就不交付。
 
 **物料层（[references/](references/case-patterns.md) · [templates/](templates/production-brief.md) · [examples/](examples/)）**
@@ -82,10 +85,9 @@ ls "$HOME/.agents/skills/Knowledge-Video-Director/SKILL.md"
 
 | 项 | 状态 | 证据 |
 |---|---|---|
-| 导演框架 SKILL.md（12 节） | `代码已有` | [SKILL.md](SKILL.md) |
-| 案例模式 14 条 | `代码已有` | [case-patterns.md](references/case-patterns.md) |
-| 模板 3 份、示例 4 份 | `代码已有` | [templates/](templates/production-brief.md) · [examples/](examples/) |
+| 框架 12 节、案例 14 条、模板 3 份、示例 4 份 | `代码已有` | [SKILL.md](SKILL.md) · [references/](references/case-patterns.md) · [templates/](templates/production-brief.md) · [examples/](examples/) |
 | 两张 README 配图 | `局部实测` | 本地 Chrome 渲染并逐张肉眼检查，无裁切、无重叠 |
+| 样片《Paper Bridge》与封面 | `局部实测` | 本地转码 1080p、抽帧核对主题，109 秒完整可播放 |
 | Codex 内实机调用、产出真实视频 | `未见实现` | 依赖外部视频 Agent，本仓库不包含生成能力 |
 
 ## 边界
@@ -103,6 +105,7 @@ Knowledge-Video-Director/
 ├── SKILL.md                  导演框架正文：12 节，从题型判定到返修协议
 ├── references/  case-patterns.md（14 类案例模式）· premium-product-film-language.md（产品片语法）
 ├── templates/   production-brief.md · asset-manifest.md · revision-note.md
+├── demo/        paperbridge-film.mp4（13 MB 样片）· paperbridge-poster.jpg（封面）
 └── examples/    四份示例 Brief（EV、Minecraft、历史绘画、产品片）
 ```
 
@@ -112,8 +115,6 @@ Knowledge-Video-Director/
 | 装完在 Codex 里看不到这个 skill | 确认目录是 `~/.agents/skills/Knowledge-Video-Director/` 且根目录有 `SKILL.md` → 重启或刷新 Codex |
 | 调用后没有逐镜分镜表 | 正常：默认委派镜头；明确说“给我 shot list / storyboard”才会输出 |
 | Brief 里出现资料里没有的数字 | 对照 §7：不确定就省略或标“示意 / schematic”，并回原始来源核实 |
-| 想换到别的 Agent 宿主 | 放到该宿主约定的 skill 目录并保留 `SKILL.md` 入口名；本仓库只在 Codex 约定下说明过安装 |
 
 ---
-
 **继续扩展**：新的创作模式写进 [references/case-patterns.md](references/case-patterns.md)（保留“模式而非事实档案”的声明），新模板放 `templates/`，新示例放 `examples/`。本仓库已公开，未附 License，转载或商用前请先确认授权。
